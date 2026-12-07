@@ -91,7 +91,7 @@ Developed as a full-stack software engineering project to explore inventory mana
 ### Product Risk Details
 ![Dashboard Analytics](screenshots/dashboard-analytics.png)
 
-### Graph
+### Stock In vs Stock Out Analytics
 ![Inventory Risk Analysis](screenshots/dashboard-risk-analysis.png)
 
 ### Stock Movement Analytics
