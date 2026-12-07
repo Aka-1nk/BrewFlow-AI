@@ -89,13 +89,13 @@ Developed as a full-stack software engineering project to explore inventory mana
 ![Dashboard Overview](screenshots/dashboard-overview.png)
 
 ### Product Risk Details
-![Dashboard Analytics](screenshots/dashboard-analytics.png)
+![Product Risk Details](screenshots/dashboard-product-risk.png)
 
-### Stock In vs Stock Out Analytics
-![Inventory Risk Analysis](screenshots/dashboard-risk-analysis.png)
+### Stock In vs Stock Out
+![Stock In vs Stock Out](screenshots/dashboard-stock-flow.png)
 
 ### Inventory by Category & Recent Stock Movements
-![Stock Movement Analytics](screenshots/dashboard-movements.png)
+![Inventory by Category and Recent Stock Movements](screenshots/dashboard-category-movements.png)
 
 ### Inventory Management
 ![Inventory Management](screenshots/inventory.png)
