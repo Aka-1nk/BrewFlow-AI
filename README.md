@@ -82,3 +82,17 @@ API keys and database passwords are supplied through environment variables and s
 ## Author
 
 Developed as a full-stack software engineering project to explore inventory management, backend development, data analytics, and AI integration.
+
+## Application Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard1.png)
+
+### Inventory Management
+![Inventory](screenshots/Inventory.png)
+
+### Stock Movements
+![Stock Movements](screenshots/Stock Movements.png)
+
+### AI Assistant
+![AI Assistant](screenshots/AI Assistant.png)
