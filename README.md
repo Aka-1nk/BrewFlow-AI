@@ -94,7 +94,7 @@ Developed as a full-stack software engineering project to explore inventory mana
 ### Stock In vs Stock Out Analytics
 ![Inventory Risk Analysis](screenshots/dashboard-risk-analysis.png)
 
-### Stock Movement Analytics
+### Inventory by Category & Recent Stock Movements
 ![Stock Movement Analytics](screenshots/dashboard-movements.png)
 
 ### Inventory Management
