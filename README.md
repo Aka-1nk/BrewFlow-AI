@@ -85,14 +85,23 @@ Developed as a full-stack software engineering project to explore inventory mana
 
 ## Application Screenshots
 
-### Dashboard
-![Dashboard](screenshots/dashboard1.png)
+### Dashboard Overview
+![Dashboard Overview](screenshots/dashboard-overview.png)
+
+### Dashboard Analytics
+![Dashboard Analytics](screenshots/dashboard-analytics.png)
+
+### Inventory Risk Analysis
+![Inventory Risk Analysis](screenshots/dashboard-risk-analysis.png)
+
+### Stock Movement Analytics
+![Stock Movement Analytics](screenshots/dashboard-movements.png)
 
 ### Inventory Management
-![Inventory](screenshots/Inventory.png)
+![Inventory Management](screenshots/inventory.png)
 
 ### Stock Movements
-![Stock Movements](screenshots/Stock Movements.png)
+![Stock Movements](screenshots/movements.png)
 
 ### AI Assistant
-![AI Assistant](screenshots/AI Assistant.png)
+![AI Assistant](screenshots/assistant.png)
