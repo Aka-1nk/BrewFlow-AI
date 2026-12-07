@@ -1,0 +1,21 @@
+# Secrets
+.env
+.env.*
+!.env.example
+backend/src/main/resources/application.properties
+
+# Java
+backend/target/
+*.class
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
