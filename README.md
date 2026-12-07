@@ -82,7 +82,6 @@ API keys and database passwords are supplied through environment variables and s
 ## Author
 
 Developed as a full-stack software engineering project to explore inventory management, backend development, data analytics, and AI integration.
-
 ## Application Screenshots
 
 ### Dashboard Overview
@@ -95,13 +94,13 @@ Developed as a full-stack software engineering project to explore inventory mana
 ![Stock In vs Stock Out](screenshots/dashboard-stock-flow.png)
 
 ### Inventory by Category & Recent Stock Movements
-![Inventory by Category and Recent Stock Movements](screenshots/dashboard-category-movements.png)
+![Inventory by Category & Recent Stock Movements](screenshots/dashboard-category-movements.png)
 
 ### Inventory Management
 ![Inventory Management](screenshots/inventory.png)
 
 ### Stock Movements
-![Stock Movements](screenshots/movements.png)
+![Stock Movements](screenshots/stock-movements.png)
 
 ### AI Assistant
-![AI Assistant](screenshots/assistant.png)
+![AI Assistant](screenshots/ai-assistant.png)
